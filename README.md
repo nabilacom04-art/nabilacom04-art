@@ -1,4 +1,10 @@
+##About me:
+🎓 First-Year Engineering Student | Aspiring Developer
 
+💻 Learning Python, HTML, CSS & JavaScript
+🎨 Interested in Coding, Technology, Creativity & Design
+🚀 Building projects and exploring new technologies
+🌱 Learning something new every day!
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@nabila_nazim18) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/nabila-nadker/)  [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:btech2026.nabilan@isu.ac.in) 
 
