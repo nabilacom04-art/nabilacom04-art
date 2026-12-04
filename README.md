@@ -2,7 +2,7 @@
 
 
 
- 🎓 First-Year Engineering Student | Aspiring Developer
+ 🎓 First-Year Engineering Student | Aspiring Data analyst
 
 💻 Learning Python, HTML, CSS & JavaScript  
 🎨 Interested in Coding, Technology, Creativity & Design  
